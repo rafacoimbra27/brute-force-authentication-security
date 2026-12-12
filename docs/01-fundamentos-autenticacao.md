@@ -37,7 +37,13 @@ O MFA adiciona uma camada de proteção caso uma senha seja descoberta ou compro
 
 **3. Política de senhas**
 
-Utilizar senhas longas, exclusivas e difíceis de adivinhar. Uma boa política deve considerar tamanho, reutilização e verificação contra senhas conhecidas como comprometidas. A complexidade também é importante, mas não deve ser o único critério. Outro ponto importante é não manter senhas salvas em navegadores, pois são susceptíveis a coleta por infosteelers, caso você não tenha um cofre de senhas, passe a utilizar o Keepass, solução gratuita e muito mais segura comparada a navegadores. 
+Utilizar senhas longas, exclusivas e difíceis de adivinhar. Uma boa política deve considerar tamanho, reutilização e verificação contra senhas conhecidas como comprometidas. A complexidade também é importante, mas não deve ser o único critério. 
+
+Outro ponto importante é a utilização de um gerenciador de senhas confiável. Essas ferramentas permitem criar e armazenar credenciais longas e exclusivas, reduzindo a reutilização de senhas e a necessidade de memorizar diversas combinações.
+
+Soluções como o KeePass oferecem recursos para organizar credenciais localmente e proteger o banco de senhas por meio de mecanismos próprios de segurança. Também é importante avaliar a proteção do dispositivo, a configuração da ferramenta e os mecanismos de autenticação utilizados.
+
+Embora navegadores modernos também ofereçam gerenciamento de senhas, a escolha da solução deve considerar os recursos de segurança disponíveis, o modelo de armazenamento e as necessidades do usuário ou da organização.
 
 **4. Revisão de serviços expostos**
 

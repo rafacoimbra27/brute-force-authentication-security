@@ -21,7 +21,7 @@ Dependendo da estratégia, podem ser utilizadas combinações geradas automatica
 - Implementar mecanismos de bloqueio ou atraso progressivo.
 - Utilizar MFA.
 - Monitorar eventos de falha e sucesso de autenticação.
-- Permitir acesso apenas de locais pré-definidos (bloqueando acesso através de outros países, por exemplo).
+- Avaliar o uso de restrições geográficas para autenticação, permitindo acessos somente de regiões compatíveis com a operação da organização, com exceções controladas para usuários autorizados.
 
 ## 2.2 Dictionary Attack
 
@@ -39,7 +39,7 @@ Diferentemente de um brute force que testa combinações de forma mais abrangent
 - Incentivar o uso de senhas longas e exclusivas.
 - Implementar MFA.
 - Monitorar tentativas de autenticação suspeitas.
-- Permitir acesso apenas de locais pré-definidos (bloqueando acesso através de outros países, por exemplo).
+- Avaliar o uso de restrições geográficas para autenticação, permitindo acessos somente de regiões compatíveis com a operação da organização, com exceções controladas para usuários autorizados.
   
 ## 2.3 Password Spraying
 
@@ -70,7 +70,7 @@ O ponto mais importante desse caso é que a segurança das credenciais não depe
 - Utilizar MFA, preferencialmente com métodos resistentes a phishing.
 - Monitorar tentativas distribuídas entre diferentes contas.
 - Avaliar o risco de credenciais expostas em vazamentos.
-- Permitir acesso apenas de locais pré-definidos (bloqueando acesso através de outros países, por exemplo).
+- Avaliar o uso de restrições geográficas para autenticação, permitindo acessos somente de regiões compatíveis com a operação da organização, com exceções controladas para usuários autorizados.
 
 ## 2.4 Credential Stuffing
 
@@ -90,7 +90,7 @@ A técnica explora principalmente a reutilização de senhas. Quando uma pessoa 
 - Verificar se as credenciais estão presentes em bases de senhas comprometidas.
 - Implementar MFA.
 - Monitorar acessos anormais e sessões suspeitas.
-- Permitir acesso apenas de locais pré-definidos (bloqueando acesso através de outros países, por exemplo).
+- Avaliar o uso de restrições geográficas para autenticação, permitindo acessos somente de regiões compatíveis com a operação da organização, com exceções controladas para usuários autorizados.
   
 ## 2.5 Comparação entre as técnicas
 

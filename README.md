@@ -2,27 +2,24 @@
 
 Repositório criado para documentar meus estudos sobre ataques contra mecanismos de autenticação, ferramentas utilizadas em testes de segurança e formas de identificar e prevenir esse tipo de ameaça.
 
-O projeto faz parte do meu aprendizado em Cybersecurity, durante o Bootcamp Santander da DIO, e também reúne conhecimentos que venho adquirindo em estudos anteriores.
+O projeto faz parte do meu aprendizado em Cybersecurity, durante o Bootcamp Santander da DIO, e também reúne conhecimentos adquiridos em estudos anteriores.
 
-## Sobre os estudos
+## Objetivo
 
-O foco principal é entender como funcionam ataques de força bruta e outras técnicas utilizadas para comprometer credenciais de acesso.
+Compreender como funcionam os ataques contra credenciais de acesso, conhecer ferramentas utilizadas em auditorias de autenticação e estudar medidas de prevenção, detecção e resposta.
 
-Durante o treinamento, tive contato com ferramentas como Medusa, Hydra, Ncrack e John the Ripper, além de ambientes de laboratório como Kali Linux e Metasploitable 2.
-
-Também pretendo explorar a relação entre essas técnicas e o trabalho de defesa, principalmente na identificação de comportamentos suspeitos e na proteção dos mecanismos de autenticação.
+A abordagem considera tanto os fundamentos de segurança ofensiva quanto sua aplicação na proteção de ambientes corporativos, com foco em Blue Team.
 
 ## Conteúdo
 
-- [ ] Fundamentos de autenticação e segurança de senhas
-- [ ] Brute Force, Dictionary Attack e Password Spraying
-- [ ] Credential Stuffing
-- [ ] Ferramentas estudadas no Kali Linux
-- [ ] Ambientes de laboratório e cenários de estudo
-- [ ] Identificação e análise de tentativas de acesso indevidas
-- [ ] Prevenção e mitigação
+1. [Fundamentos de autenticação e análise de tentativas de acesso](docs/01-fundamentos-autenticacao.md)
+2. [Tipos de ataques contra mecanismos de autenticação](docs/02-tipos-ataques-autenticacao.md)
+3. [Ferramentas para auditoria de autenticação](docs/03-ferramentas-auditoria-autenticacao.md)
+4. [Ambientes de laboratório e metodologia de testes](docs/04-ambientes-laboratorio-metodologia.md)
+5. [Detecção, prevenção e resposta a ataques de autenticação](docs/05-deteccao-prevencao-e-resposta.md)
+6. [Aprendizados e considerações finais](docs/06-aprendizados-e-consideracoes-finais.md)
 
-## Ferramentas estudadas
+## Ferramentas e tecnologias estudadas
 
 - Kali Linux
 - Medusa
@@ -31,23 +28,31 @@ Também pretendo explorar a relação entre essas técnicas e o trabalho de defe
 - John the Ripper
 - WPScan
 - Patator
+- VirtualBox
+- Metasploitable 2
+- DVWA
 
 ## Abordagem
 
 Minha atuação e meus estudos são voltados principalmente para segurança defensiva (Blue Team).
 
-Por isso, além de compreender como os ataques funcionam, o objetivo é estudar quais sinais podem indicar essas atividades, quais riscos representam para uma organização e quais medidas podem ser adotadas para reduzir a exposição.
+Por isso, além de compreender como os ataques funcionam, o projeto aborda formas de identificar atividades suspeitas, avaliar riscos e aplicar medidas para reduzir a exposição dos mecanismos de autenticação.
 
-Os conteúdos deste repositório possuem finalidade educacional. Não serão publicados dados corporativos, credenciais ou informações de ambientes internos.
+Os conteúdos possuem finalidade educacional. Os exemplos e estudos devem ser realizados somente em ambientes próprios ou com autorização. Não são publicados dados corporativos, credenciais ou informações de ambientes internos.
 
 ## Referências
 
 - [DIO – Bootcamp Santander Cybersecurity](https://web.dio.me/)
 - [Kali Linux](https://www.kali.org/)
 - [Medusa](http://www.foofus.net/jmk/medusa/medusa.html)
-- [Nmap](https://nmap.org/book/)
+- [THC-Hydra](https://github.com/vanhauser-thc/thc-hydra)
+- [Ncrack](https://nmap.org/ncrack/)
 - [John the Ripper](https://www.openwall.com/john/)
+- [WPScan](https://wpscan.com/)
+- [Patator](https://github.com/lanjelot/patator)
+- [Oracle VirtualBox](https://www.virtualbox.org/)
+- [DVWA](https://github.com/digininja/DVWA)
 
 ---
 
-*Repositório de estudos pessoais em Cybersecurity.*
+*Projeto de estudos pessoais em Cybersecurity.*

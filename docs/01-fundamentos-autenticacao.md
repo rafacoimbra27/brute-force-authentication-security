@@ -55,6 +55,6 @@ Centralizar e analisar os logs de autenticação, acompanhar alertas de seguran�
 
 ## Considerações
 
-Esse tipo de ocorrência mostra que nem todo alerta relacionado a um endereço suspeito representa necessariamente um ataque de força bruta. A análise precisa considerar o comportamento observado e o contexto do ambiente.
+A análise de tentativas de autenticação deve combinar o contexto dos eventos, a correlação de informações e a validação de possíveis acessos bem-sucedidos. Indicadores isolados, como a reputação de um endereço IP ou a quantidade de falhas, não são suficientes para classificar uma atividade como maliciosa.
 
-Também reforça a importância de revisar configurações legadas. Um serviço ativo e sem utilização pode representar uma exposição desnecessária, mesmo que não exista uma vulnerabilidade conhecida associada a ele.
+Além do monitoramento, a revisão contínua das configurações e dos serviços expostos é essencial para reduzir a superfície de ataque. A combinação de autenticação multifator, políticas adequadas de senhas, limitação de tentativas e desativação de serviços sem finalidade operacional contribui para fortalecer a proteção dos mecanismos de autenticação.

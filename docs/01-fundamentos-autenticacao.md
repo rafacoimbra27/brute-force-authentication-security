@@ -1,18 +1,14 @@
 # 1. Fundamentos de autenticação e análise de tentativas de acesso
 
-## Um cenário observado em ambiente corporativo
+## Análise contextual de alertas de autenticação
 
-Recentemente, na empresa onde atuo, recebemos um alerta relacionado à utilização de contas honeytoken com privilégios administrativos (admin/root).
+A análise de eventos de autenticação exige uma visão que vá além da identificação de tentativas malsucedidas. É necessário correlacionar diferentes indicadores, considerando a origem das conexões, a reputação dos endereços IP, a frequência dos eventos, os serviços envolvidos e o contexto da infraestrutura.
 
-Ao iniciar a análise, identifiquei que o firewall mantinha a porta 1701 aberta, com o serviço L2TP ativo. Era uma configuração aparentemente legada, pois o serviço não estava sendo utilizado naquele ambiente.
+Na prática, um alerta isolado não deve ser tratado automaticamente como um incidente confirmado. A investigação precisa considerar os registros disponíveis, identificar possíveis padrões de comportamento e verificar se houve autenticação bem-sucedida ou alguma atividade posterior que indique comprometimento.
 
-Nos logs, identifiquei duas tentativas de acesso originadas de um endereço IP localizado na Alemanha. Ao consultar a reputação desse endereço no AbuseIPDB, encontrei diversos registros relacionados a brute force e outras atividades suspeitas.
+Outro aspecto importante é a revisão periódica dos serviços expostos. Serviços legados, portas desnecessariamente abertas e mecanismos de autenticação que não fazem mais parte da operação podem representar pontos de entrada para atividades não autorizadas.
 
-Apesar do histórico negativo do IP, o comportamento observado naquele evento não correspondia ao padrão clássico de força bruta. Foram registradas apenas duas tentativas, com um intervalo aproximado de uma hora entre elas.
-
-Como medida de contenção, realizei o bloqueio do endereço IP no firewall e em nossas ferramentas de segurança, além da desativação do serviço/porta exposta.
-
-Esse caso reforçou a importância de analisar o contexto de cada alerta. Um endereço com histórico de atividades maliciosas merece atenção, mas a classificação de um incidente deve considerar também os eventos registrados, a frequência das tentativas e o serviço que está sendo acessado.
+Essa abordagem permite transformar alertas em informações úteis para a tomada de decisão, priorizando medidas de contenção, redução da superfície de exposição e aprimoramento dos controles de segurança.
 
 ## O que observar em tentativas de autenticação
 

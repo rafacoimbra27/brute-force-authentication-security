@@ -10,7 +10,7 @@ Nos logs, identifiquei duas tentativas de acesso originadas de um endereço IP l
 
 Apesar do histórico negativo do IP, o comportamento observado naquele evento não correspondia ao padrão clássico de força bruta. Foram registradas apenas duas tentativas, com um intervalo aproximado de uma hora entre elas.
 
-Como medida de contenção, realizei o bloqueio do endereço IP no firewall e nas ferramentas de segurança da Microsoft (Microsoft Defender), além da desativação do serviço/porta exposta.
+Como medida de contenção, realizei o bloqueio do endereço IP no firewall e em nossas ferramentas de segurança, além da desativação do serviço/porta exposta.
 
 Esse caso reforçou a importância de analisar o contexto de cada alerta. Um endereço com histórico de atividades maliciosas merece atenção, mas a classificação de um incidente deve considerar também os eventos registrados, a frequência das tentativas e o serviço que está sendo acessado.
 

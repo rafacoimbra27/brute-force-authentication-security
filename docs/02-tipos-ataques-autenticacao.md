@@ -47,15 +47,15 @@ O Password Spraying utiliza uma abordagem diferente: em vez de testar muitas sen
 
 Essa estratégia pode explorar hábitos previsíveis dos usuários e, dependendo da frequência das tentativas, dificultar a identificação por mecanismos que observam apenas o número de falhas em uma conta individual.
 
-### Exemplo observado em um pentest
+## Relação entre informações públicas e senhas previsíveis
 
-Em um teste de intrusão realizado recentemente no ambiente corporativo, foram identificados padrões de senhas associados a informações da própria organização e a combinações previsíveis.
+Em avaliações de segurança, é importante considerar que informações disponíveis publicamente sobre uma organização, seus colaboradores e sua estrutura podem ser utilizadas para formular hipóteses de senhas previsíveis.
 
-O levantamento também considerou informações encontradas em vazamentos antigos. A partir desses dados, a equipe de pentest conseguiu comprometer uma conta.
+Esse risco aumenta quando usuários adotam combinações relacionadas a nomes, datas, departamentos, serviços ou outros elementos que podem ser facilmente identificados. Credenciais previamente expostas em vazamentos também podem ser utilizadas em tentativas de acesso não autorizado, especialmente quando há reutilização de senhas entre diferentes serviços.
 
-Esse cenário demonstra que uma senha pode atender a determinados requisitos de complexidade e ainda assim ser previsível. A inclusão de números e caracteres especiais não garante proteção quando a estrutura utilizada é conhecida ou facilmente dedutível.
+Esse cenário reforça a importância de adotar políticas que impeçam o uso de senhas comprometidas ou previsíveis, incentivar o uso de senhas exclusivas, implementar autenticação multifator (MFA) e monitorar padrões anormais de autenticação.
 
-O ponto mais importante desse caso é que a segurança das credenciais não depende apenas de regras de composição. Também é necessário considerar senhas já expostas, reutilização de credenciais e padrões adotados pelos usuários.
+A segurança das credenciais não depende apenas de sua complexidade, mas também da conscientização dos usuários, da proteção das informações e dos controles aplicados aos mecanismos de autenticação.
 
 **O que observar:**
 - Tentativas de autenticação distribuídas entre várias contas.

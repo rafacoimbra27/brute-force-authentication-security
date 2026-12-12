@@ -95,7 +95,7 @@ O bloqueio de um endereço IP pode ser uma medida válida de contenção, mas n�
 
 A identificação de atividades suspeitas pode envolver diferentes ferramentas e fontes:
 
-- **Microsoft Defender:** recursos de proteção, alertas e investigação de atividades suspeitas nos ambientes cobertos pela solução.
+- **EDR/XDR:** recursos de proteção, alertas e investigação de atividades suspeitas nos ambientes cobertos pela solução.
 - **Logs de autenticação:** registros dos sistemas operacionais, diretórios, aplicações e serviços.
 - **Firewall:** informações sobre conexões, origens, destinos e serviços acessados.
 - **Inteligência de ameaças:** informações sobre reputação de IPs, domínios e indicadores de comprometimento.
